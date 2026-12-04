@@ -2,39 +2,6 @@
  "source": "https://bang-dream.com/events/",
  "events": [
   {
-   "url": "https://bang-dream.com/events/evanescence_avemujica/",
-   "title": "EVANESCENCE 2026 JAPAN",
-   "category": "ライブ",
-   "date_text": "2026年12月1日(火)・2日(水)・4日(金)",
-   "venue_text": "SGC HALL ARIAKE、Zepp Osaka Bayside",
-   "summary": "12月1日(火)・2日(水)東京公演、4日(金)大阪公演 Ave Mujica出演",
-   "bands": [
-    "Ave Mujica"
-   ],
-   "kind": "출연",
-   "stops": [
-    {
-     "date": "2026-12-01",
-     "venue": ""
-    },
-    {
-     "date": "2026-12-02",
-     "venue": ""
-    },
-    {
-     "date": "2026-12-04",
-     "venue": ""
-    }
-   ],
-   "venues": [
-    "SGC HALL ARIAKE",
-    "Zepp Osaka Bayside"
-   ],
-   "venue_note": "SGC HALL ARIAKE、Zepp Osaka Bayside",
-   "prices": [],
-   "sales": []
-  },
-  {
    "url": "https://bang-dream.com/events/yumemita_yunos_party_lv3/",
    "title": "千石ユノ主催DJイベント「YUNO’s PARTY Lv.3」",
    "category": "イベント",
@@ -943,5 +910,5 @@
    ]
   }
  ],
- "updated": "2026-11-28 07:13 JST"
+ "updated": "2026-12-05 07:10 JST"
 }
