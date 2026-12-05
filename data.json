@@ -2,70 +2,6 @@
  "source": "https://bang-dream.com/events/",
  "events": [
   {
-   "url": "https://bang-dream.com/events/yumemita_yunos_party_lv3/",
-   "title": "千石ユノ主催DJイベント「YUNO’s PARTY Lv.3」",
-   "category": "イベント",
-   "date_text": "2026年12月5日(土)",
-   "venue_text": "duo MUSIC EXCHANGE",
-   "summary": "",
-   "bands": [
-    "夢限大みゅーたいぷ"
-   ],
-   "kind": "이벤트",
-   "stops": [
-    {
-     "date": "2026-12-05",
-     "venue": "duo MUSIC EXCHANGE"
-    }
-   ],
-   "venues": [
-    "duo MUSIC EXCHANGE"
-   ],
-   "venue_note": "",
-   "prices": [
-    [
-     "特典付き1Fスタンディング",
-     "9,900円(税込）"
-    ],
-    [
-     "1Fスタンディング",
-     "6,600円(税込)"
-    ],
-    [
-     "特典付き2Fスタンディング",
-     "9,900円(税込）"
-    ],
-    [
-     "2Fスタンディング",
-     "6,600円(税込)"
-    ],
-    [
-     "特典付き2Fスタンディング 女性限定エリア",
-     "9,900円(税込）"
-    ],
-    [
-     "2Fスタンディング 女性限定エリア",
-     "6,600円(税込)"
-    ]
-   ],
-   "sales": [
-    {
-     "name": "一般発売",
-     "period": "2026年11月28日(土) 12:00 ～",
-     "start": "2026-11-28T12:00:00+09:00",
-     "end": null,
-     "closed": false
-    },
-    {
-     "name": "プレイガイド先行",
-     "period": "2026年11月4日(水) 22:30 ～ 11月16日(月) 23:59",
-     "start": "2026-11-04T22:30:00+09:00",
-     "end": "2026-11-16T23:59:00+09:00",
-     "closed": true
-    }
-   ]
-  },
-  {
    "url": "https://bang-dream.com/events/ikka-dumb-rock_1st/",
    "title": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」",
    "category": "ライブ",
@@ -98,7 +34,7 @@
      "period": "2026年11月14日(土) 12:00 ～",
      "start": "2026-11-14T12:00:00+09:00",
      "end": null,
-     "closed": false
+     "closed": true
     },
     {
      "name": "最速先行抽選",
@@ -910,5 +846,5 @@
    ]
   }
  ],
- "updated": "2026-12-05 07:10 JST"
+ "updated": "2026-12-06 07:03 JST"
 }
