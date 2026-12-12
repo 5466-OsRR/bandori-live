@@ -2,50 +2,6 @@
  "source": "https://bang-dream.com/events/",
  "events": [
   {
-   "url": "https://bang-dream.com/events/ikka-dumb-rock_1st/",
-   "title": "一家Dumb Rock! 1st GIG「ピース＆グルーヴ」",
-   "category": "ライブ",
-   "date_text": "2026年12月12日(土)",
-   "venue_text": "duo MUSIC EXCHANGE",
-   "summary": "",
-   "bands": [
-    "一家Dumb Rock!"
-   ],
-   "kind": "단독",
-   "stops": [
-    {
-     "date": "2026-12-12",
-     "venue": "duo MUSIC EXCHANGE"
-    }
-   ],
-   "venues": [
-    "duo MUSIC EXCHANGE"
-   ],
-   "venue_note": "",
-   "prices": [
-    [
-     "1Fスタンディング",
-     "6,600円(税込)"
-    ]
-   ],
-   "sales": [
-    {
-     "name": "一般発売",
-     "period": "2026年11月14日(土) 12:00 ～",
-     "start": "2026-11-14T12:00:00+09:00",
-     "end": null,
-     "closed": true
-    },
-    {
-     "name": "最速先行抽選",
-     "period": "2026年9月30日(水) 10:00 ～ 11月1日(日) 23:59まで",
-     "start": "2026-09-30T10:00:00+09:00",
-     "end": "2026-11-01T23:59:00+09:00",
-     "closed": true
-    }
-   ]
-  },
-  {
    "url": "https://bang-dream.com/events/nakamachiarale_live2026/",
    "title": "NAKAMACHI ARALE LIVE 2026「RESONEXT」",
    "category": "ライブ",
@@ -862,5 +818,5 @@
    ]
   }
  ],
- "updated": "2026-12-12 07:26 JST"
+ "updated": "2026-12-13 07:30 JST"
 }
