@@ -518,10 +518,11 @@
    "category": "ライブ",
    "date_text": "2027年3月13日(土)・14日(日)",
    "venue_text": "みずほPayPayドーム福岡",
-   "summary": "3月13日(土) MyGO!!!!!、14日(日) Ave Mujica出演",
+   "summary": "3月13日(土) MyGO!!!!!、夢限大みゅーたいぷ 14日(日) Ave Mujica出演",
    "bands": [
     "MyGO!!!!!",
-    "Ave Mujica"
+    "Ave Mujica",
+    "夢限大みゅーたいぷ"
    ],
    "kind": "출연",
    "stops": [
@@ -836,5 +837,5 @@
    ]
   }
  ],
- "updated": "2026-12-18 06:53 JST"
+ "updated": "2026-12-19 06:51 JST"
 }
