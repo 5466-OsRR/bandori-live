@@ -597,6 +597,48 @@
    ]
   },
   {
+   "url": "https://bang-dream.com/events/ymmt_asiatour2027/",
+   "title": "夢限大みゅーたいぷ ASIA TOUR 2027",
+   "category": "ライブ",
+   "date_text": "2027年4月11日(日)・5月15日(土)・16日(日)・8月14日(土)・15日(日)",
+   "venue_text": "Zepp New Taipei・KBS Arena Hall・AsiaWorld-Expo, Hall 5",
+   "summary": "",
+   "bands": [
+    "夢限大みゅーたいぷ"
+   ],
+   "kind": "투어",
+   "stops": [
+    {
+     "date": "2027-04-11",
+     "venue": ""
+    },
+    {
+     "date": "2027-05-15",
+     "venue": ""
+    },
+    {
+     "date": "2027-05-16",
+     "venue": ""
+    },
+    {
+     "date": "2027-08-14",
+     "venue": ""
+    },
+    {
+     "date": "2027-08-15",
+     "venue": ""
+    }
+   ],
+   "venues": [
+    "Zepp New Taipei",
+    "KBS Arena Hall",
+    "AsiaWorld-Expo, Hall 5"
+   ],
+   "venue_note": "Zepp New Taipei・KBS Arena Hall・AsiaWorld-Expo, Hall 5",
+   "prices": [],
+   "sales": []
+  },
+  {
    "url": "https://bang-dream.com/events/mygo_10th/",
    "title": "MyGO!!!!! 10th LIVE「僕たちのいまを越えて」",
    "category": "ライブ",
@@ -766,5 +808,5 @@
    ]
   }
  ],
- "updated": "2026-12-28 10:17 JST"
+ "updated": "2026-12-30 10:54 JST"
 }
